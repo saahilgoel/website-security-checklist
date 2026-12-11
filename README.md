@@ -6,6 +6,19 @@ A practical, plain-language checklist for owners and small teams who run a websi
 
 Maintained by the Rootscan team (rootscan.ai). MIT licensed. Corrections welcome via issues.
 
+## Checklist index
+
+| Guide | Use it when |
+|---|---|
+| [Pre-launch security checklist](pre-launch-security-checklist.md) | You are about to launch any website or web app |
+| [Vibe coding security checklist](vibe-coding-security-checklist.md) | Your app was built with Lovable, Bolt, v0, Cursor, Claude Code or similar |
+| [Next.js security checklist](nextjs-security-checklist.md) | You run Next.js (App Router or Pages Router) |
+| [Lovable and Supabase security checklist](lovable-supabase-security-checklist.md) | Your app uses Supabase, with Lovable or any other builder |
+| [Pentest report sample and template](pentest-report-sample.md) | You need to read, judge or write a penetration test report |
+| [`check.sh`](check.sh) | You want a passive, read-only command-line check of your own site |
+
+The sections below are the general website checklist.
+
 ## 1. HTTPS and TLS
 
 - [ ] The whole site loads over `https://`, including images, scripts and forms.
