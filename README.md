@@ -1,4 +1,6 @@
-# Website Security Checklist for Small Businesses
+# Website security checklist by Rootscan AI pentest
+
+[Rootscan](https://rootscan.ai/) is an AI pentest for websites and web apps: free public security scan, paid AI pentests. Starts at $49. Typical custom apps around $149. Exact price shown before you pay. See [pricing](https://rootscan.ai/pricing/). This repository collects free website security checklists, including a [vibe coding security checklist](vibe-coding-security-checklist.md), plus a [penetration test report sample](pentest-report-sample.md) you can compare against a real report.
 
 A practical, plain-language checklist for owners and small teams who run a website or web app. Work through it top to bottom. Most items take minutes and need no security background.
 
