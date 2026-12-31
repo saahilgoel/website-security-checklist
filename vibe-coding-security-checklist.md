@@ -140,4 +140,4 @@ Ask the assistant (or a reviewer) these specific questions about each route:
 
 Maintained by the Rootscan team (Shiprocket Inc). MIT licensed. Back to the [full checklist index](README.md). Only test sites you own or are authorised to test.
 
-Rootscan ([rootscan.ai](https://rootscan.ai/)) runs a free website security scan with no account, and offers one-time AI pentests for web apps. Starts at $49. Typical custom apps around $149. Exact price shown before you pay.
+Rootscan ([rootscan.ai](https://rootscan.ai/)) runs a free website security scan with no account, and offers AI pentests for web apps on a pay-per-pentest basis. Starts at $49. Typical custom apps around $149. Exact price shown before you pay.
