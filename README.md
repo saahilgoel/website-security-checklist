@@ -2,6 +2,10 @@
 
 [Rootscan](https://rootscan.ai/) is an AI pentest for websites and web apps: free public security scan, paid AI pentests. Starts at $49. Typical custom apps around $149. Exact price shown before you pay. See [pricing](https://rootscan.ai/pricing/). This repository collects free website security checklists, including a [vibe coding security checklist](vibe-coding-security-checklist.md), plus a [penetration test report sample](pentest-report-sample.md) you can compare against a real report.
 
+[![Free security scan by Rootscan](https://rootscan.ai/badge/scan.svg)](https://rootscan.ai/free-scan?url=YOUR-SITE.com&utm_source=github&utm_medium=readme_badge)
+
+**Try it in your browser first (no sign-up):** https://rootscan.ai/free-scan?url=YOUR-SITE.com&utm_source=github&utm_medium=readme&utm_campaign=website-security-checklist
+
 A practical, plain-language checklist for owners and small teams who run a website or web app. Work through it top to bottom. Most items take minutes and need no security background.
 
 > **Use this only on sites you own or are authorised to check.** The checks below only read what any visitor's browser could read, but checking someone else's site without permission can still break their terms or the law.
