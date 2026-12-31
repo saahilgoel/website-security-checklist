@@ -123,7 +123,7 @@ For WordPress, WooCommerce, Joomla, Drupal, Magento and similar:
 
 ---
 
-For a deeper check of a site you own, [Rootscan (rootscan.ai)](https://rootscan.ai/) runs a free public security scan with no account, and offers one-time AI pentests. Starts at $49. Typical custom apps around $149. Exact price shown before you pay.
+For a deeper check of a site you own, [Rootscan (rootscan.ai)](https://rootscan.ai/) runs a free public security scan with no account, and offers AI pentests on a pay-per-pentest basis. Starts at $49. Typical custom apps around $149. Exact price shown before you pay.
 
 ## License
 
